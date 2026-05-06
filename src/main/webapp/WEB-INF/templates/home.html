@@ -1,0 +1,9 @@
+<body th:class="${currentTheme == 'dark' ? 'bg-dark text-white' : 'bg-light text-dark'}">
+<h1>Chào mừng đến với RikkeiMall</h1>
+<p>Giao diện hiện tại: <span th:text="${currentTheme}"></span></p>
+
+<form action="/change-theme" method="post">
+    <button name="theme" value="dark">Chế độ Ban đêm</button>
+    <button name="theme" value="light">Chế độ Sáng</button>
+</form>
+</body>
